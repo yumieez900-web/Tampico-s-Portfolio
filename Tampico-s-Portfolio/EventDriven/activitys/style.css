@@ -582,3 +582,109 @@ footer {
     font-size: 23px;
   }
 }
+
+/* INTERACTIVE MAP SECTION */
+.map-wrapper {
+  background: rgba(24, 13, 41, 0.88);
+  padding: 24px 28px;
+  border-radius: 14px;
+  width: 100%;
+  max-width: 1150px;
+  margin: 0 auto;
+  border: 1px solid rgba(192, 132, 252, 0.28);
+  box-shadow: 0 12px 32px rgba(8, 3, 18, 0.6);
+}
+
+.map-label {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #e9d5ff;
+  font-size: 0.95rem;
+  letter-spacing: 0.3px;
+}
+
+.search-row {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.search-row input,
+.location-select {
+  width: 100%;
+  padding: 11px 15px;
+  border-radius: 8px;
+  border: 1px solid rgba(192, 132, 252, 0.25);
+  background-color: #1e1133;
+  color: #f3e8ff;
+  font-family: inherit;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.search-row input::placeholder {
+  color: #9d86b8;
+}
+
+.search-row input:focus,
+.location-select:focus {
+  border-color: #c084fc;
+  box-shadow: 0 0 0 3px rgba(192, 132, 252, 0.18);
+}
+
+.location-select {
+  margin-bottom: 20px;
+  cursor: pointer;
+}
+
+
+#map {
+  width: 100%;
+  height: 350px; 
+  border-radius: 10px;
+  border: 1px solid rgba(192, 132, 252, 0.3);
+  z-index: 1;
+}
+
+.map-controls {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 18px;
+}
+
+.map-btn {
+  background-color: #c084fc;
+  color: #130824;
+  border: 1px solid #d8b4fe;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 700;
+  font-family: inherit;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.map-btn:hover {
+  background-color: #d8b4fe;
+  transform: translateY(-1px);
+}
+
+
+.custom-pin {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 2.5px solid #f3e8ff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+}
+
+
+.leaflet-popup-content-wrapper,
+.leaflet-popup-tip {
+  background-color: #1e1133;
+  color: #f3e8ff;
+  border: 1px solid rgba(192, 132, 252, 0.35);
+}

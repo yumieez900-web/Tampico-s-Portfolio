@@ -15,6 +15,11 @@
       rel="stylesheet"
     />
 
+      <!-- LEAFLET MAP CSS -->
+<link
+  rel="stylesheet"
+  href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+/>
     <!-- MAIN CSS -->
     <link rel="stylesheet" href="style.css" />
   </head>
@@ -174,26 +179,45 @@
     </section>
 
     <!-- LOCATION MAP -->
-    <section class="section location" id="map-section">
-      <div class="section-heading">
-        <span>✦</span>
+   <section class="section location" id="map-section">
+  <div class="section-heading">
+    <span>✦</span>
+    <div>
+      <h2>Location Map</h2>
+      <p>Search, select, or click anywhere on the map to pin a location!</p>
+    </div>
+  </div>
 
-        <div>
-          <h2>Location Map</h2>
-          <p>Find me here!</p>
-        </div>
-      </div>
+  <div class="map-wrapper">
 
-      <div class="map-container">
-        <iframe
-          title="Map of the Philippines"
-          src="https://www.openstreetmap.org/export/embed.html?bbox=120.5%2C4.5%2C127.5%2C21.5&layer=mapnik"
-          loading="lazy"
-        ></iframe>
-      </div>
+    <label for="locationSearch" class="map-label">Search pinned locations</label>
+    <div class="search-row">
+      <input
+        type="text"
+        id="locationSearch"
+        placeholder="Search by name or description..."
+      />
+      <button type="button" id="clearSearchBtn" class="map-btn">Clear</button>
+    </div>
 
-      <p class="map-caption">⌖ Philippines</p>
-    </section>
+    
+    <label for="locationSelect" class="map-label">Select a pinned location</label>
+    <select id="locationSelect" class="location-select">
+      <option value="">-- Choose a location --</option>
+    </select>
+
+  
+    <div id="map"></div>
+
+ 
+    <div class="map-controls">
+      <button type="button" id="zoomOutBtn" class="map-btn">Zoom Out</button>
+      <button type="button" id="showAllBtn" class="map-btn">Show All Locations</button>
+    </div>
+  </div>
+
+  <p class="map-caption">⌖ Philippines</p>
+</section>
 
     <!-- CONTACT SECTION -->
     <section class="section contact" id="contact">
@@ -232,6 +256,10 @@
 
     <!-- FOOTER -->
     <footer>☾ © <span id="year"></span> KZ.dev</footer>
+
+    <!-- LEAFLET MAP JS -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="script.js"></script>
 
     <!-- MAIN JAVASCRIPT -->
     <script src="script.js"></script>
